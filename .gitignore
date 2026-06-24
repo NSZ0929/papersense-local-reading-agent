@@ -1,0 +1,21 @@
+# Virtual environment and secrets
+.venv/
+.env
+.env.*
+!.env.example
+
+# Python cache and tests
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local generated data
+outputs/
+
+# Local PDFs
+*.pdf
+
+# Editor and operating-system files
+.vscode/
+.DS_Store
+Thumbs.db

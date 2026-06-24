@@ -1,0 +1,6 @@
+ollama
+streamlit
+pydantic
+python-dotenv
+pytest
+pypdf
